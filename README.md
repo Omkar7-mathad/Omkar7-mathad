@@ -180,10 +180,7 @@ Hi, I'm **Omkar Mathad**!
 </p>
 
 ---
-### 🧩 My LeetCode Streaks
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/OmkarMathad?theme=dark&font=Montserrat&ext=heatmap" alt="LeetCode Stats" />
-</p>
+
 
 ---
 ### 🤝 Connect with Me
